@@ -1,0 +1,6 @@
+@ProfileGenie.ApiService_HostAddress = http://localhost:5159
+
+GET {{ProfileGenie.ApiService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
